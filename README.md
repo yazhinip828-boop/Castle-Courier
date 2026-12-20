@@ -11,3 +11,4 @@ Confirm prompts with Space or Enter.
 Track remaining delivery time, dispatch count, and active stage at the top.
 Display clear stage-clear and retry overlays between delivery runs.
 ## Hazards & Routing
+Read guard patrol paths before crossing coutyards and narrow corridors.
