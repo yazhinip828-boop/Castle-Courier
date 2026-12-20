@@ -13,3 +13,4 @@ Display clear stage-clear and retry overlays between delivery runs.
 ## Hazards & Routing
 Read guard patrol paths before crossing coutyards and narrow corridors.
 Watch for timed traps and floor hazards that punish rushed shortcuts.
+Use wall corners and pillars to break line of sight while waiting for openings.
