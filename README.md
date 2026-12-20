@@ -17,3 +17,4 @@ Use wall corners and pillars to break line of sight while waiting for openings.
 Plan dispatch chains so high-value scrolls are delivered before time expires.
 ## Level Design & Replayability
 Experiment with alternate routes to shave seconds off clear times and beat par.
+## Web Build & Controls Reference
