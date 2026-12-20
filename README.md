@@ -6,3 +6,4 @@ Deliver royal scrolls to each marked pedestal before the countdown hits zero.
 ## Controls 
 Move with WASD or Arrow keys.
 Restart the current level with R.
+Confirm prompts with Space or Enter.
