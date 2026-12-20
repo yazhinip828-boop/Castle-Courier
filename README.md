@@ -3,3 +3,4 @@ Deliver royal dispathes before time runs out.
 Avoid patrolling guards and castle hazards along the route.
 ## Gameplay
 Deliver royal scrolls to each marked pedestal before the countdown hits zero.
+## Controls 
