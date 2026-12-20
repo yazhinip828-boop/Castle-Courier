@@ -19,3 +19,4 @@ Plan dispatch chains so high-value scrolls are delivered before time expires.
 Experiment with alternate routes to shave seconds off clear times and beat par.
 ## Web Build & Controls Reference
 Run the browser build directly from GitHub Pages with no external plugins required.
+Controls: WASD or Arrow keys to move.
