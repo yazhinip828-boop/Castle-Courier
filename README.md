@@ -9,3 +9,4 @@ Restart the current level with R.
 Confirm prompts with Space or Enter.
 ## HUD & Overlays
 Track remaining delivery time, dispatch count, and active stage at the top.
+Display clear stage-clear and retry overlays between delivery runs.
