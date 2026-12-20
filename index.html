@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Castle Courier</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="hud">
+      <div class="hud-left">
+        <span class="hud-title">CASTLE COURIER</span>
+        <span class="hud-badge" id="hud-level">Level 1 / 5 — The Outer Hall</span>
+      </div>
+      <div class="hud-stats">
+        <div class="stat-box">
+          <span class="stat-label">TARGETS</span>
+          <span class="stat-value" id="hud-targets">0 / 1</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">SCORE</span>
+          <span class="stat-value" id="hud-score">0</span>
+        </div>
+        <div class="stat-box timer-box" id="timer-box">
+          <span class="stat-label">TIME</span>
+          <span class="stat-value" id="hud-time">45.0s</span>
+        </div>
+        <button class="btn-icon" id="btn-mute" title="Toggle Sound" aria-label="Toggle Sound">🔊</button>
+        <button class="btn-restart" id="btn-restart" title="Restart Level (R)">↻ Restart</button>
+      </div>
+    </header>
+
+    <main class="canvas-stage">
+      <canvas id="game-canvas" width="800" height="520"></canvas>
+
+      <!-- Overlay: Start / Level Intro / Win / Lose -->
+      <div class="overlay" id="overlay">
+        <div class="overlay-card" id="overlay-card">
+          <div class="overlay-crest" id="overlay-crest">📜</div>
+          <h1 id="overlay-title">Castle Courier</h1>
+          <p class="overlay-subtitle" id="overlay-subtitle">
+            Deliver the royal dispatches before time runs out. Avoid patrolling guards and castle hazards.
+          </p>
+          <div class="overlay-meta" id="overlay-meta">
+            <span><strong>Move:</strong> WASD / Arrow Keys</span>
+            <span><strong>Restart:</strong> R</span>
+          </div>
+          <button class="btn-primary" id="overlay-btn">Begin Dispatch</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="controls-bar">
+      <span>Move: <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd></span>
+      <span>Restart Level: <kbd>R</kbd></span>
+      <span>Confirm: <kbd>Space</kbd> / <kbd>Enter</kbd></span>
+    </footer>
+  </div>
+
+  <script src="sprites.js"></script>
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
